@@ -7,7 +7,7 @@ Full-stack engineer based in Pune, India. I like shipping products end to end. I
 - **Currently** building **AirCloser**, a conversational sales agent that sells online courses inside Instagram and WhatsApp DMs.
 - Most of this work is in private client repositories, so the live products are linked instead.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-karanjawane-7ba836262/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-atharva--karanjawane.vercel.app-d4ff3f?style=flat&logo=vercel&logoColor=black&labelColor=d4ff3f)](https://atharva-karanjawane.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-karanjawane-7ba836262/)
 
 ### Tech stack
 
