@@ -81,9 +81,11 @@
   <img src="https://streak-stats.demolab.com/?user=atharva-karanjawane&theme=tokyonight&hide_border=true&background=0d1117&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak" />
 </p>
 
+<!-- Turn on once the METRICS_TOKEN secret is set (private repos + languages):
 <p align="center">
   <img src="./metrics.svg" alt="GitHub metrics" width="100%" />
 </p>
+-->
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%" />
