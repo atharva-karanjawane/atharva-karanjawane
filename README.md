@@ -26,6 +26,4 @@ Full-stack engineer based in Pune, India. I build and maintain production web pl
 
 <img src="https://streak-stats.demolab.com/?user=atharva-karanjawane&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
-<!-- Turn on once the METRICS_TOKEN secret is set (adds private repos and languages):
-<img src="./metrics.svg" alt="GitHub metrics" width="100%" />
--->
+<img src="./metrics.svg" alt="GitHub metrics: activity, repositories and most used languages" width="100%" />
