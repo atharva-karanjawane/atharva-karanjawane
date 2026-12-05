@@ -23,6 +23,7 @@ jobs:
           plugin_languages_limit: 5
           plugin_languages_ignored: html, css, scss, jupyter notebook, mako, dockerfile, shell, powershell, batchfile, makefile, cython, c, fortran, plpgsql, procfile, meson, smarty
           plugin_languages_details: percentage
+          plugin_languages_skipped: krishi-kalyan, agri-prosper, team_3482_odoo_hackathon_25
       - uses: lowlighter/metrics@v3.34
         with:
           filename: metrics-activity.svg
@@ -36,3 +37,5 @@ jobs:
           plugin_isocalendar_duration: full-year
           plugin_lines: yes
           plugin_lines_sections: history
+          plugin_lines_skipped: krishi-kalyan, agri-prosper, team_3482_odoo_hackathon_25
+          plugin_lines_delay: 30
