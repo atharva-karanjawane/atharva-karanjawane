@@ -22,3 +22,17 @@ jobs:
           plugin_languages: yes
           plugin_languages_limit: 5
           plugin_languages_ignored: html, css, scss, jupyter notebook, mako, dockerfile, shell, powershell, batchfile, makefile, cython, c, fortran, plpgsql, procfile, meson, smarty
+          plugin_languages_details: percentage
+      - uses: lowlighter/metrics@v3.34
+        with:
+          filename: metrics-activity.svg
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: atharva-karanjawane
+          template: classic
+          base: ""
+          config_timezone: Asia/Kolkata
+          config_display: large
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_lines: yes
+          plugin_lines_sections: history
