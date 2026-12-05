@@ -35,7 +35,3 @@ jobs:
           config_display: large
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_lines: yes
-          plugin_lines_sections: history
-          plugin_lines_skipped: krishi-kalyan, agri-prosper, team_3482_odoo_hackathon_25
-          plugin_lines_delay: 30

@@ -29,4 +29,4 @@ Full-stack engineer based in Pune, India. I like shipping products end to end. I
 
 <img src="./metrics.svg" alt="GitHub metrics: activity, repositories and most used languages" width="100%" />
 
-<img src="./metrics-activity.svg" alt="Contribution calendar for the past year and lines of code changed over time" width="100%" />
+<img src="./metrics-activity.svg" alt="Contribution calendar for the past year with streaks and commits per day" width="100%" />
